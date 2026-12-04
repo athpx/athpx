@@ -39,9 +39,3 @@
 | **[Youplay](https://github.com/athpx/Youplay)** | Personal ad-free YouTube playlist & music queue web player ([Live Demo](https://athpx.github.io/Youplay/)) | `HTML` `CSS` `JS` `YouTube API` |
 <!--| **[Project Name 2](https://github.com/YOUR_USERNAME/repo-2)** | คำอธิบายสั้นๆ เช่น Mod หรือเครื่องมือที่เขียนเอง | `Java` `Fabric` |
 | **[Project Name 3](https://github.com/YOUR_USERNAME/repo-3)** | คำอธิบายสั้นๆ เช่น ระบบเกมหรือ Utility | `Luau` / `C#` |-->
-
----
-
-### ⚡ Recent Activity
-<!--START_SECTION:activity-->
-<!--END_SECTION:activity-->
