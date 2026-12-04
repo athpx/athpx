@@ -1,61 +1,50 @@
-<h1 align="center">👋 Hello Im Athip</h1>
-<br />
-<br />
-<p align="center"><b>🏙 I live in Thailand</b></p>
-<br />
-<br />
-
 <div align="center">
-  <img
-    src="https://komarev.com/ghpvc/?username=Athip1107&label=Profile%20views&color=3D424A&style=for-the-badge&"
-    alt="Athip"
-  />
+  <h1>Hi, I'm Athip 👋</h1>
+  <p>
+    Developer interested in Web Development, Game Modding, and Linux Systems.
+  </p>
+
+  <!-- ลิงก์ติดต่อ / พอร์ตโฟลิโอ -->
+  <p>
+    <a href="https://athp.space" target="_blank">
+      <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
+    </a>
+    <a href="mailto:your.email@example.com">
+      <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+    </a>
+  </p>
 </div>
 
-<br />
-<br />
+---
 
-<h3 align="center">My Skills 💻</h3>
+### 🧑‍💻 About Me
+- 🔭 Currently building interactive web apps and game systems.
+- 🌱 Exploring system administration, Linux environments, and backend architecture.
+- ⚡ Fun fact: I enjoy tinkering with OS setups and optimizing workflows.
+
+---
+
+### 🛠️ Tech Stack
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=html,css,tailwind,js,java,lua,cs,linux,git,vercel,vscode" alt="Tech Stack" />
+</p>
+
+---
+
+### 🚀 Featured Projects
+
+| Project | Description | Tech Stack |
+| :--- | :--- | :--- |
+| **[Project Name 1](https://github.com/YOUR_USERNAME/repo-1)** | คำอธิบายสั้นๆ ว่าโปรเจกต์นี้ทำอะไรได้บ้าง | `HTML` `Tailwind` `JS` |
+| **[Project Name 2](https://github.com/YOUR_USERNAME/repo-2)** | คำอธิบายสั้นๆ เช่น Mod หรือเครื่องมือที่เขียนเอง | `Java` `Fabric` |
+| **[Project Name 3](https://github.com/YOUR_USERNAME/repo-3)** | คำอธิบายสั้นๆ เช่น ระบบเกมหรือ Utility | `Luau` / `C#` |
+
+---
+
+### 📊 GitHub Stats
+
 <div align="center">
-  <img
-    alt="Javascript"
-    src="https://img.shields.io/badge/javascript-%23323330.svg?style=flat&logo=javascript&logoColor=%23F7DF1E"
-  />
-  <img
-    alt="HTML"
-    src="https://img.shields.io/badge/html5-%23E34F26.svg?style=flat&logo=html5&logoColor=white"
-  />
-  <img
-    alt="CSS"
-    src="https://img.shields.io/badge/css3-%231572B6.svg?style=flat&logo=css3&logoColor=white"
-  />
+  <img height="165em" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&hide_border=true&bg_color=00000000&title_color=58a6ff&text_color=8b949e&icon_color=58a6ff" />
+  <img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&hide_border=true&bg_color=00000000&title_color=58a6ff&text_color=8b949e" />
 </div>
-<br />
-
-<h3 align="center">Github Stats 🧭</h3>
-<div align="center">
-    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Athip1107&langs_count=10&layout=compact&theme=react&hide_border=true&bg_color=0D1117&title_color=3E98B4&icon_color=3E98B4"/>
-  <br />
-
-</div>
-<br />
-
-<h3 align="center">Connect with me 📩</h3>
-<div align="center">
-  <a href="https://github.com/Athip1107">
-    <img
-      align="center"
-      alt="Athip | Github"
-      src="http://img.shields.io/badge/-Github-181717?style=flat-square&logo=github&logoColor=FFFFFF"
-    />
-  </a>
-  <a href="https://discord.com/users/1167039438971486293">
-    <img
-      align="center"
-      alt="Athip | Discord"
-      src="http://img.shields.io/badge/-Discord-7289DA?style=flat-square&logo=discord&logoColor=FFFFFF"
-    />
-  </a>
-<br>
-<br>
-<br>
