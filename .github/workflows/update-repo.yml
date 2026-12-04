@@ -1,0 +1,21 @@
+name: Update README
+
+on:
+  schedule:
+    # รันอัตโนมัติทุกๆ 6 ชั่วโมง
+    - cron: '0 */6 * * *'
+  workflow_dispatch: # เปิดให้กดสั่งรันเองได้ตลอดเวลา
+
+permissions:
+  contents: write # สำคัญ: อนุญาตให้บอทเขียนทับไฟล์ README.md ได้
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: jamesgeorge007/github-activity-readme@master
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        with:
+          MAX_LINES: 5 # จำนวนรายการล่าสุดที่ต้องการแสดง
