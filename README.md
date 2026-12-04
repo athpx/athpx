@@ -27,7 +27,7 @@
 ### 🛠️ Tech Stack
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=html,css,tailwind,js,java,lua,cs,linux,git,vercel,vscode" alt="Tech Stack" />
+  <img src="https://skillicons.dev/icons?i=html,css,js,lua,linux,git,vercel,vscode" alt="Tech Stack" />
 </p>
 
 ---
